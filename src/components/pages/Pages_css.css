@@ -1,0 +1,141 @@
+/*Resteos*/
+
+body{
+    display: flex;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    justify-content: center;
+}
+#root{
+    display: flex;  
+    height: 100vh;
+    width: 100vw;
+    background-color: blue;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*Catalogo*/
+
+
+#products{
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: rgb(32, 107, 107);
+    height: 80vh;
+    width: 70vw;
+    padding: 3vh;
+}
+
+.producto{
+    display: flex;
+    background-color: yellow;
+    align-items: center;
+    flex-direction: column;
+    height: 35vh;
+    width: 15vw;
+    border-radius: 15px;
+   
+}
+.producto-imagen{
+  width: 150px;  
+  height: 150px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.producto-nombre{
+    font-size: 2.4rem;
+    color: aquamarine;
+}
+.producto-descripcion{
+    color: violet;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*Karrito*/
+
+
+td>img{
+  width: 60px;
+}
+
+table{
+  
+  flex-direction: column;
+  background-color: yellow;
+  border: 10px #cdcdcd;
+  border-collapse: collapse;
+  height: 60vh;
+  width: 40vw;
+  min-height: 30vh;
+}
+
+thead{
+flex: 1;
+}
+
+
+
+td>img{
+  width: 60px;
+}
+
+td , th ,tbody{
+    justify-content: center;
+    align-items: center;
+
+  border: 10px #cdcdcd solid;
+}
+
+.btn-karrito{
+    bottom: 0%;
+    
+}
